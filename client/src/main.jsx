@@ -13,7 +13,7 @@ const productKey=p=>p._id||p.name;
 
 const Bottle=({color,className='h-32'})=>(<svg viewBox="0 0 80 110" className={className} aria-hidden="true"><rect x="28" y="4" width="24" height="22" rx="3" fill="#3b2a35"/><rect x="33" y="26" width="14" height="10" fill="#c7a564"/><rect x="10" y="36" width="60" height="70" rx="12" fill={color} opacity=".85"/><rect x="16" y="42" width="7" height="56" rx="3" fill="#fff" opacity=".35"/><rect x="24" y="60" width="32" height="22" fill="#fff9"/></svg>);
 
-const Banner=({title,color,children,image,className=''})=>(<section className="wrap my-8"><div className={`flex items-center justify-between gap-4 rounded-lg p-6 md:p-12 ${image?'banner-image':'bg-gradient-to-r from-blush to-mauve'} ${className}`}><div className={image?'rounded-lg bg-white/80 p-4 backdrop-blur-sm':''}><h2 className="max-w-sm font-serif text-2xl md:text-4xl">{title}</h2><p className="my-3 max-w-xs text-sm">Perfumes for women, men and everyone, made to last from morning to night.</p>{children}</div>{!image&&<Bottle color={color} className="h-40 md:h-64"/>}</div></section>);
+const Banner=({title,color,children,image,className=''})=>(<section className="wrap my-8"><div className={`flex items-center justify-between gap-4 rounded-lg p-6 md:p-12 ${image?'banner-image':'bg-gradient-to-r from-blush to-mauve'} ${className}`}><div className={image?'rounded-lg bg-white/70 p-4':''}><h2 className="max-w-sm font-serif text-2xl md:text-4xl">{title}</h2><p className="my-3 max-w-xs text-sm">Perfumes for women, men and everyone, made to last from morning to night.</p>{children}</div>{!image&&<Bottle color={color} className="h-40 md:h-64"/>}</div></section>);
 
 function Home({products,add,demo}){
   const [cat,setCat]=useState('all');
